@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>About – Thumula Bhashana</title>
+  <meta name="description" content="About Thumula Bhashana — AI-focused IT undergraduate at SLIIT, Dean's List recipient, education timeline, and certifications.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="pg"></div>
+  <div class="cr" id="cr"></div>
+  <canvas id="bg3d" aria-hidden="true"></canvas>
+  <div class="bgfx" aria-hidden="true"><i class="bl b1"></i><i class="bl b2"></i></div>
+  <div id="page-curtain" class="active"><div style="text-align:center"><div class="curtain-logo">thumula<span>.</span>dev</div><div class="curtain-bar"><i></i></div></div></div>
+
+  <nav class="site-nav">
+    <div class="wrap">
+      <a class="logo" href="index.html">thumula<span>.</span>dev</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a class="act" href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="tg" id="tg" aria-label="Toggle light or dark theme">◐</button>
+        <a class="btn p nav-hire" href="contact.html" style="padding:8px 16px;font-size:13px">Hire me</a>
+        <button class="menu-btn" id="menu-btn" aria-label="Open navigation menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <button class="drawer-close" id="drawer-close" aria-label="Close navigation menu">✕</button>
+    <a href="index.html">Home</a>
+    <a class="act" href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <main class="wrap">
+    <header class="page-header rv">
+      <span class="eyebrow">About me</span>
+      <h1>Practical engineering, <span class="grad">powered by AI</span></h1>
+      <p class="lead">I’m an AI-focused IT undergraduate at SLIIT with a strong foundation in data structures, algorithms, and object-oriented programming—turning ideas into resilient, human-centered systems.</p>
+    </header>
+
+    <section class="rv" style="padding-top:16px">
+      <div class="bento">
+        <div class="card feat s8">
+          <span class="num">01 · ENGINEERING PHILOSOPHY</span>
+          <h3>Who I am &amp; how I build</h3>
+          <p>I enjoy bridging backend reliability with intelligent automation: from ASP.NET Core 8 and FastAPI microservices to React frontends, and from Retrieval-Augmented Generation (RAG) pipelines to multi-agent LangGraph workflows with human review in the loop.</p>
+          <p style="margin-top:12px">My focus is on building AI features that degrade gracefully, expose clear reasoning, and integrate cleanly with real-world databases, role-based access control, and real-time event streams.</p>
+          <div class="tags">
+            <span class="tag">Agentic AI</span>
+            <span class="tag">RAG Pipelines</span>
+            <span class="tag">NLP</span>
+            <span class="tag">Full-Stack Architecture</span>
+            <span class="tag">Real-Time Systems</span>
+          </div>
+        </div>
+
+        <div class="card s4" style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
+          <img src="assets/img/avatar.jpg" alt="Thumula Bhashana" width="140" height="140" style="border-radius:50%;object-fit:cover;border:3px solid var(--a);margin-bottom:16px;box-shadow:0 0 28px var(--glow)">
+          <h3>Thumula Bhashana</h3>
+          <p style="font-size:13.5px;margin-bottom:14px">BSc (Hons) IT · AI Specialization</p>
+          <div class="pl" style="margin-top:0;justify-content:center">
+            <a href="skills.html">View tech stack</a>
+            <a class="lv" href="contact.html">Contact</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="rv">
+      <span class="eyebrow">Academic journey</span>
+      <h2>Education</h2>
+      <div class="bento">
+        <div class="card s12">
+          <div class="timeline">
+            <div class="timeline-item">
+              <small>2024 – 2028 (Expected)</small>
+              <h3>SLIIT – BSc (Hons) in Information Technology</h3>
+              <p>Specializing in Artificial Intelligence. Awarded <strong>Dean’s List</strong> recognition in Year 1 Semester 2 and Year 2 Semester 2.</p>
+              <div class="tags">
+                <span class="tag">Data Structures &amp; Algorithms</span>
+                <span class="tag">Object-Oriented Programming</span>
+                <span class="tag">Machine Learning</span>
+                <span class="tag">Deep Learning</span>
+                <span class="tag">Probability &amp; Statistics</span>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <small>Secondary Education</small>
+              <h3>Bandarawela Central College</h3>
+              <p>Completed G.C.E. Advanced Level, building a strong analytical and mathematical foundation for computer science and AI engineering.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="rv">
+      <span class="eyebrow">Credentials</span>
+      <h2>Certifications</h2>
+      <div class="bento">
+        <article class="card s4">
+          <span class="num">IBM</span>
+          <h3>AI Fundamentals</h3>
+          <p>Core concepts in artificial intelligence, machine learning workflows, ethics, and applied AI systems.</p>
+        </article>
+        <article class="card s4">
+          <span class="num">DEEPLEARNING.AI</span>
+          <h3>CNNs in TensorFlow &amp; ML</h3>
+          <p>Convolutional Neural Networks in TensorFlow, plus supervised Regression &amp; Classification modeling.</p>
+        </article>
+        <article class="card s4">
+          <span class="num">UNIV. OF MORATUWA</span>
+          <h3>Python Programming</h3>
+          <p>Structured Python development, problem solving, data handling, and scripting fundamentals.</p>
+        </article>
+        <article class="card s6">
+          <span class="num">AMAZON WEB SERVICES</span>
+          <h3>AWS Educate: Introduction to Cloud 101</h3>
+          <p>Cloud architecture fundamentals, core compute/storage services, and deployment principles.</p>
+        </article>
+        <article class="card s6">
+          <span class="num">MICROSOFT AZURE</span>
+          <h3>Azure Services, Lifecycles &amp; Security</h3>
+          <p>Microsoft Azure Services &amp; Lifecycles, Management Tools, and Cloud Security Solutions.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="y">2026</span> Thumula Bhashana · Built with care</span>
+      <div class="footer-links">
+        <a href="https://github.com/Thumula99" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/thumula-bhashana-551695292" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:thumula.bhashana@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/bg3d.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
+

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Contact – Thumula Bhashana</title>
+  <meta name="description" content="Get in touch with Thumula Bhashana for AI engineering internships, full-stack software collaborations, and project inquiries.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="pg"></div>
+  <div class="cr" id="cr"></div>
+  <canvas id="bg3d" aria-hidden="true"></canvas>
+  <div class="bgfx" aria-hidden="true"><i class="bl b1"></i><i class="bl b2"></i></div>
+  <div id="page-curtain" class="active"><div style="text-align:center"><div class="curtain-logo">thumula<span>.</span>dev</div><div class="curtain-bar"><i></i></div></div></div>
+
+  <nav class="site-nav">
+    <div class="wrap">
+      <a class="logo" href="index.html">thumula<span>.</span>dev</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a class="act" href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="tg" id="tg" aria-label="Toggle light or dark theme">◐</button>
+        <a class="btn p nav-hire" href="contact.html" style="padding:8px 16px;font-size:13px">Hire me</a>
+        <button class="menu-btn" id="menu-btn" aria-label="Open navigation menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <button class="drawer-close" id="drawer-close" aria-label="Close navigation menu">✕</button>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a class="act" href="contact.html">Contact</a>
+  </div>
+
+  <main class="wrap">
+    <header class="page-header rv">
+      <span class="eyebrow">Contact</span>
+      <h1>Let’s build <span class="grad">something together</span></h1>
+      <p class="lead">I’m actively looking for internship and project opportunities in AI and software engineering. My inbox is always open.</p>
+    </header>
+
+    <section class="rv" style="padding-top:8px">
+      <div class="bento">
+        <div class="card feat s5">
+          <span class="num">01 · DIRECT CHANNELS</span>
+          <h3>Connect with me</h3>
+          <p>Reach out directly via email or connect on LinkedIn and GitHub.</p>
+
+          <div style="display:grid;gap:12px;margin-top:20px">
+            <div style="padding:16px;border-radius:14px;border:1px solid var(--line);background:var(--bg-2)">
+              <small style="font:600 11.5px var(--font-mono);color:var(--b)">EMAIL</small>
+              <div style="font-weight:600;margin:4px 0 10px;word-break:break-all">thumula.bhashana@gmail.com</div>
+              <div class="pl" style="margin-top:0">
+                <a class="lv" href="mailto:thumula.bhashana@gmail.com">Send email ↗</a>
+                <button type="button" id="copy-email">Copy address</button>
+              </div>
+            </div>
+
+            <a href="https://linkedin.com/in/thumula-bhashana-551695292" target="_blank" rel="noopener" style="padding:16px;border-radius:14px;border:1px solid var(--line);background:var(--bg-2);display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <small style="font:600 11.5px var(--font-mono);color:var(--a)">LINKEDIN</small>
+                <div style="font-weight:600">Thumula Bhashana</div>
+              </div>
+              <span>↗</span>
+            </a>
+
+            <a href="https://github.com/Thumula99" target="_blank" rel="noopener" style="padding:16px;border-radius:14px;border:1px solid var(--line);background:var(--bg-2);display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <small style="font:600 11.5px var(--font-mono);color:var(--a)">GITHUB</small>
+                <div style="font-weight:600">@Thumula99</div>
+              </div>
+              <span>↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="card s7">
+          <span class="num">02 · MESSAGE</span>
+          <h3>Send a quick note</h3>
+          <p style="margin-bottom:18px">Fill out the details below to open your email client pre-addressed with your message.</p>
+          <form id="contact-form" class="form-grid">
+            <div class="form-group">
+              <label for="name">YOUR NAME</label>
+              <input class="input" id="name" name="name" type="text" placeholder="Jane Doe" required>
+            </div>
+            <div class="form-group">
+              <label for="subject">TOPIC / ROLE</label>
+              <input class="input" id="subject" name="subject" type="text" placeholder="AI Engineering Internship / Collaboration" required>
+            </div>
+            <div class="form-group">
+              <label for="message">MESSAGE</label>
+              <textarea class="input" id="message" name="message" placeholder="Tell me about your team, project, or opportunity..." required></textarea>
+            </div>
+            <div>
+              <button class="btn p" type="submit">Send message →</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="y">2026</span> Thumula Bhashana · Built with care</span>
+      <div class="footer-links">
+        <a href="https://github.com/Thumula99" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/thumula-bhashana-551695292" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:thumula.bhashana@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/bg3d.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const copyBtn = document.getElementById('copy-email');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', async () => {
+          try {
+            await navigator.clipboard.writeText('thumula.bhashana@gmail.com');
+            window.showToast('Email copied to clipboard');
+          } catch {
+            window.showToast('thumula.bhashana@gmail.com');
+          }
+        });
+      }
+
+      const form = document.getElementById('contact-form');
+      if (form) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('name').value.trim();
+          const subject = document.getElementById('subject').value.trim();
+          const msg = document.getElementById('message').value.trim();
+          const mailto = `mailto:thumula.bhashana@gmail.com?subject=${encodeURIComponent(subject + ' — from ' + name)}&body=${encodeURIComponent(msg)}`;
+          window.showToast('Opening your email client...');
+          window.location.href = mailto;
+        });
+      }
+    });
+  </script>
+</body>
+</html>
+

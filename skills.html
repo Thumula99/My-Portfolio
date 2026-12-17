@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Skills – Thumula Bhashana</title>
+  <meta name="description" content="Technical skills of Thumula Bhashana — Python, TypeScript, C#, React, ASP.NET Core, FastAPI, LangGraph, RAG, TensorFlow, and Cloud Platforms.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="pg"></div>
+  <div class="cr" id="cr"></div>
+  <canvas id="bg3d" aria-hidden="true"></canvas>
+  <div class="bgfx" aria-hidden="true"><i class="bl b1"></i><i class="bl b2"></i></div>
+  <div id="page-curtain" class="active"><div style="text-align:center"><div class="curtain-logo">thumula<span>.</span>dev</div><div class="curtain-bar"><i></i></div></div></div>
+
+  <nav class="site-nav">
+    <div class="wrap">
+      <a class="logo" href="index.html">thumula<span>.</span>dev</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a class="act" href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="tg" id="tg" aria-label="Toggle light or dark theme">◐</button>
+        <a class="btn p nav-hire" href="contact.html" style="padding:8px 16px;font-size:13px">Hire me</a>
+        <button class="menu-btn" id="menu-btn" aria-label="Open navigation menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <button class="drawer-close" id="drawer-close" aria-label="Close navigation menu">✕</button>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a class="act" href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <main class="wrap">
+    <header class="page-header rv">
+      <span class="eyebrow">Capabilities</span>
+      <h1>Tech stack &amp; <span class="grad">AI toolkit</span></h1>
+      <p class="lead">A balanced engineering toolkit spanning production web backends, cross-platform UIs, deep learning pipelines, and multi-agent LLM orchestration.</p>
+    </header>
+
+    <section class="rv" style="padding-top:8px">
+      <div class="filter-bar" role="group" aria-label="Filter skill categories">
+        <button class="filter-btn active" data-filter="all">All Stacks</button>
+        <button class="filter-btn" data-filter="lang">Languages</button>
+        <button class="filter-btn" data-filter="web">Web &amp; Backend</button>
+        <button class="filter-btn" data-filter="aiml">AI / ML / DL</button>
+        <button class="filter-btn" data-filter="llm">LLM &amp; Agents</button>
+        <button class="filter-btn" data-filter="tools">Cloud &amp; Tools</button>
+      </div>
+
+      <div class="bento" id="skills-grid">
+        <article class="card feat s6" data-cat="lang">
+          <span class="num">01 · CORE</span>
+          <h3>Programming Languages</h3>
+          <p>Strong command of strongly-typed and scripting languages for backend APIs, AI pipelines, and interactive frontends.</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-row">
+              <div class="skill-row-head"><span>Python (AI / FastAPI / ML)</span><span>94%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-w="94%"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-row-head"><span>TypeScript &amp; JavaScript</span><span>88%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-w="88%"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-row-head"><span>C# &amp; Java</span><span>85%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-w="85%"></div></div>
+            </div>
+          </div>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">Java</span><span class="tag">C#</span><span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">SQL</span><span class="tag">HTML</span><span class="tag">CSS</span>
+          </div>
+        </article>
+
+        <article class="card s6" data-cat="web">
+          <span class="num">02 · ARCHITECTURE</span>
+          <h3>Web, Mobile &amp; Backend</h3>
+          <p>Building scalable REST APIs, real-time SignalR hubs, relational databases, and responsive client applications.</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-row">
+              <div class="skill-row-head"><span>React &amp; Modern Frontend</span><span>90%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-w="90%"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-row-head"><span>ASP.NET Core 8 &amp; FastAPI</span><span>88%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-w="88%"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-row-head"><span>PostgreSQL &amp; SignalR</span><span>84%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-w="84%"></div></div>
+            </div>
+          </div>
+          <div class="tags">
+            <span class="tag">React</span><span class="tag">ASP.NET Core</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">SignalR</span><span class="tag">REST APIs</span><span class="tag">Flutter</span>
+          </div>
+        </article>
+
+        <article class="card s6" data-cat="aiml">
+          <span class="num">03 · INTELLIGENCE</span>
+          <h3>AI / ML / Deep Learning</h3>
+          <p>Model training, hyperparameter optimization, transformer fine-tuning, and rigorous evaluation with accuracy/F1 metrics.</p>
+          <div class="tags">
+            <span class="tag">TensorFlow</span><span class="tag">scikit-learn</span><span class="tag">Transformers</span><span class="tag">DistilBERT</span><span class="tag">Optuna</span>
+          </div>
+        </article>
+
+        <article class="card feat s6" data-cat="llm">
+          <span class="num">04 · AGENTIC WORKFLOWS</span>
+          <h3>LLM / RAG / Multi-Agent Systems</h3>
+          <p>Designing stateful agent graphs, vector retrieval pipelines, document chunking, and human-in-the-loop verification.</p>
+          <div class="tags">
+            <span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">OpenAI API</span><span class="tag">Gemini API</span><span class="tag">FAISS</span><span class="tag">ChromaDB</span><span class="tag">PyPDF</span>
+          </div>
+        </article>
+
+        <article class="card s12" data-cat="tools">
+          <span class="num">05 · INFRASTRUCTURE &amp; FOUNDATIONS</span>
+          <h3>Tools, Cloud Platforms &amp; Quantitative Foundations</h3>
+          <p>Version control, rapid AI prototyping, cloud fundamentals across AWS and Azure, and statistical rigor.</p>
+          <div class="tags">
+            <span class="tag">Git / GitHub</span><span class="tag">Streamlit</span><span class="tag">AWS</span><span class="tag">Microsoft Azure</span><span class="tag">Probability &amp; Statistics</span><span class="tag">Model Evaluation</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="y">2026</span> Thumula Bhashana · Built with care</span>
+      <div class="footer-links">
+        <a href="https://github.com/Thumula99" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/thumula-bhashana-551695292" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:thumula.bhashana@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/bg3d.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const btns = document.querySelectorAll('.filter-btn');
+      const cards = document.querySelectorAll('#skills-grid .card');
+      btns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          btns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          const f = btn.dataset.filter;
+          cards.forEach(c => {
+            c.style.display = (f === 'all' || c.dataset.cat === f) ? '' : 'none';
+          });
+        });
+      });
+    });
+  </script>
+</body>
+</html>
+

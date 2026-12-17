@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Projects – Thumula Bhashana</title>
+  <meta name="description" content="Selected AI and Full-Stack projects by Thumula Bhashana: MediFlow AI, RepoPilot, LangGraph AI Research Assistant, RAG Document Q&A, and Emotion Detector.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="pg"></div>
+  <div class="cr" id="cr"></div>
+  <canvas id="bg3d" aria-hidden="true"></canvas>
+  <div class="bgfx" aria-hidden="true"><i class="bl b1"></i><i class="bl b2"></i></div>
+  <div id="page-curtain" class="active"><div style="text-align:center"><div class="curtain-logo">thumula<span>.</span>dev</div><div class="curtain-bar"><i></i></div></div></div>
+
+  <nav class="site-nav">
+    <div class="wrap">
+      <a class="logo" href="index.html">thumula<span>.</span>dev</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a class="act" href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="tg" id="tg" aria-label="Toggle light or dark theme">◐</button>
+        <a class="btn p nav-hire" href="contact.html" style="padding:8px 16px;font-size:13px">Hire me</a>
+        <button class="menu-btn" id="menu-btn" aria-label="Open navigation menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <button class="drawer-close" id="drawer-close" aria-label="Close navigation menu">✕</button>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a class="act" href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <main class="wrap">
+    <header class="page-header rv">
+      <span class="eyebrow">Selected work</span>
+      <h1>Projects &amp; <span class="grad">AI systems</span></h1>
+      <p class="lead">Production-minded full-stack platforms, stateful multi-agent workflows, RAG pipelines, and fine-tuned NLP models.</p>
+    </header>
+
+    <section class="rv" style="padding-top:8px">
+      <div class="filter-bar" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all">All (5)</button>
+        <button class="filter-btn" data-filter="agents">Multi-Agent AI</button>
+        <button class="filter-btn" data-filter="rag">RAG &amp; LLM</button>
+        <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+        <button class="filter-btn" data-filter="nlp">NLP / ML</button>
+      </div>
+
+      <div class="bento" id="projects-grid">
+        <article class="card feat s12" data-tags="agents fullstack">
+          <div class="feat-split">
+            <div>
+              <span class="num">01 · FEATURED</span>
+              <h3>MediFlow AI – Multi-Agent Healthcare Management System</h3>
+              <p>Cross-platform system for appointment booking, clinical consultations, e-prescriptions, pharmacy dispensing, and inventory replenishment.</p>
+              <ul>
+                <li>Four-agent AI workflow for specialist recommendations, clinical decision support, medication checks, and inventory forecasting, with human review of clinical and operational decisions.</li>
+                <li>Real-time consultation updates via SignalR, role-based access control, and resilient AI service fallbacks.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">React 19</span><span class="tag">TypeScript</span><span class="tag">ASP.NET Core 8</span><span class="tag">C#</span><span class="tag">PostgreSQL</span><span class="tag">FastAPI</span><span class="tag">LangGraph</span><span class="tag">Flutter</span><span class="tag">SignalR</span>
+              </div>
+              <div class="pl">
+                <a class="lv" href="https://medi-flow-ai-seven.vercel.app/" target="_blank" rel="noopener">Live demo ↗</a>
+                <a href="https://github.com/Thumula99/MediFlow-AI" target="_blank" rel="noopener">Code</a>
+                <a href="https://drive.google.com/file/d/16eH0q9nNVtDQFkaW5DGRWCY-2TQBwJ2E/view" target="_blank" rel="noopener">Demo video ▶</a>
+                <button type="button" data-arch="mediflow">Architecture ✦</button>
+              </div>
+            </div>
+            <div class="proj-media">
+              <img src="assets/Projects/images/mediflow.png" alt="MediFlow AI multi-agent healthcare management interface" loading="lazy">
+            </div>
+          </div>
+        </article>
+
+        <article class="card s6" data-tags="agents rag">
+          <div class="proj-media">
+            <img src="assets/Projects/images/repopilot.png" alt="RepoPilot AI developer support agent interface" loading="lazy">
+          </div>
+          <span class="num">02 · DEVELOPER AGENT</span>
+          <h3>RepoPilot – AI Developer Support Agent</h3>
+          <p>Agentic RAG assistant connected to GitHub repositories that answers technical questions from docs and source code.</p>
+          <ul>
+            <li>Query routing, issue search, bug report generation, and ticket priority classification.</li>
+            <li>Local vector storage with ChromaDB for fast semantic retrieval.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">LangGraph</span><span class="tag">ChromaDB</span><span class="tag">Gemini API</span><span class="tag">Streamlit</span>
+          </div>
+          <div class="pl">
+            <a class="lv" href="https://repopilot-sw8kpx88w4u6vvrmzrbzlh.streamlit.app/" target="_blank" rel="noopener">Live demo ↗</a>
+            <a href="https://github.com/Thumula99/Repopilot" target="_blank" rel="noopener">Code</a>
+            <button type="button" data-arch="repopilot">Architecture ✦</button>
+          </div>
+        </article>
+
+        <article class="card s6" data-tags="agents rag">
+          <div class="proj-media">
+            <img src="assets/Projects/images/aiResearchAssistant.png" alt="LangGraph AI Research Assistant interface" loading="lazy">
+          </div>
+          <span class="num">03 · RESEARCH WORKFLOW</span>
+          <h3>LangGraph AI Research Assistant</h3>
+          <p>Multi-agent assistant that searches arXiv, summarises papers, compares methods, and generates structured reports.</p>
+          <ul>
+            <li>Planner, search, summariser, critic, comparison, and report nodes structure the reasoning flow.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">LangGraph</span><span class="tag">Gemini API</span><span class="tag">arXiv API</span><span class="tag">ChromaDB</span>
+          </div>
+          <div class="pl">
+            <a class="lv" href="https://ai-research-assistant-mufddy6euwuepglvzrebwc.streamlit.app/" target="_blank" rel="noopener">Live demo ↗</a>
+            <a href="https://github.com/Thumula99/ai-research-assistant" target="_blank" rel="noopener">Code</a>
+            <a href="https://drive.google.com/drive/folders/1kU_fGHaaHNr3XYNBC7rbQFcw805I5C-h" target="_blank" rel="noopener">Demo video ▶</a>
+            <button type="button" data-arch="research">Architecture ✦</button>
+          </div>
+        </article>
+
+        <article class="card s6" data-tags="rag">
+          <div class="proj-media">
+            <img src="assets/Projects/images/DOCUMENT%20Q%26A.png" alt="RAG Based Document Q&A System interface" loading="lazy">
+          </div>
+          <span class="num">04 · DOCUMENT Q&amp;A</span>
+          <h3>RAG Based Document Q&amp;A System</h3>
+          <p>End-to-end Retrieval Augmented Generation pipeline: ingestion, chunking, embeddings, vector retrieval, and answer synthesis.</p>
+          <ul>
+            <li>FAISS similarity search with LLM answer synthesis behind an interactive web UI.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">LangChain</span><span class="tag">FAISS</span><span class="tag">Gemini API</span><span class="tag">Streamlit</span>
+          </div>
+          <div class="pl">
+            <a class="lv" href="https://rag-based-pdf-question-answering-system-jo4nekkhstxm9tweznunz9.streamlit.app/" target="_blank" rel="noopener">Live demo ↗</a>
+            <a href="https://github.com/Thumula99/RAG-Based-PDF-Question-Answering-System" target="_blank" rel="noopener">Code</a>
+            <button type="button" data-arch="ragdoc">Architecture ✦</button>
+          </div>
+        </article>
+
+        <article class="card s6" data-tags="nlp">
+          <span class="num">05 · DEEP LEARNING</span>
+          <h3>Emotion Detector – NLP Classification</h3>
+          <p>Fine-tuned DistilBERT on 20,000 labelled tweets (dair-ai/emotion) across six emotion classes, reaching <strong style="color:var(--text)">94% test accuracy</strong>.</p>
+          <ul>
+            <li>Class weighting, Optuna hyperparameter tuning, early stopping, and accuracy/F1 evaluation.</li>
+            <li>Streamlit app for real-time inference.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Transformers</span><span class="tag">DistilBERT</span><span class="tag">Optuna</span><span class="tag">Streamlit</span>
+          </div>
+          <div class="pl">
+            <a href="https://github.com/Thumula99/Emotion-Detector-NLP-based-" target="_blank" rel="noopener">Code</a>
+            <button type="button" data-arch="emotion">Architecture ✦</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="cta" style="margin-top:28px">
+        <a class="btn" href="https://github.com/Thumula99" target="_blank" rel="noopener">See more repositories on GitHub →</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="arch-modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+    <div class="modal-3d">
+      <button class="modal-close" id="modal-close" aria-label="Close modal">✕</button>
+      <span class="eyebrow" id="modal-eyebrow">System architecture</span>
+      <h3 id="modal-title" style="font-size:24px;margin-bottom:12px"></h3>
+      <p id="modal-desc" style="color:var(--muted);margin-bottom:16px"></p>
+      <ul id="modal-points" style="padding-left:18px;display:grid;gap:8px;color:var(--text);font-size:14.5px"></ul>
+    </div>
+  </div>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="y">2026</span> Thumula Bhashana · Built with care</span>
+      <div class="footer-links">
+        <a href="https://github.com/Thumula99" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/thumula-bhashana-551695292" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:thumula.bhashana@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/bg3d.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const btns = document.querySelectorAll('.filter-btn');
+      const cards = document.querySelectorAll('#projects-grid .card');
+      btns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          btns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          const f = btn.dataset.filter;
+          cards.forEach(c => {
+            const tags = (c.dataset.tags || '').split(' ');
+            c.style.display = (f === 'all' || tags.includes(f)) ? '' : 'none';
+          });
+        });
+      });
+
+      const ARCH = {
+        mediflow: {
+          title: 'MediFlow AI – Architecture',
+          desc: 'Hybrid full-stack + multi-agent AI architecture with human-in-the-loop clinical safety.',
+          points: [
+            'Frontend: React 19 (TypeScript) web portal + Flutter mobile client.',
+            'Core API & Real-Time: ASP.NET Core 8 with PostgreSQL and SignalR live consultation hubs.',
+            'AI Engine: FastAPI + LangGraph orchestrating 4 specialized agents (Triage, Clinical Support, Medication Check, Inventory Forecast).',
+            'Reliability: Role-based access control and deterministic fallbacks when AI services are unavailable.'
+          ]
+        },
+        repopilot: {
+          title: 'RepoPilot – Agentic RAG Flow',
+          desc: 'Stateful LangGraph router that indexes GitHub repositories into ChromaDB.',
+          points: [
+            'Ingestion: Parses repository documentation and source code into semantic vector chunks.',
+            'Routing Node: Classifies incoming developer queries (Q&A, Issue Search, Bug Report, Priority Triage).',
+            'Synthesis: Gemini API generates grounded responses with source references.'
+          ]
+        },
+        research: {
+          title: 'LangGraph AI Research Assistant',
+          desc: 'Six-node multi-agent research pipeline for automated literature review.',
+          points: [
+            'Planner & Search Nodes: Decompose research questions and query the arXiv API.',
+            'Summariser & Critic Nodes: Extract key contributions and evaluate methodology gaps.',
+            'Comparison & Report Nodes: Cross-compare papers stored in ChromaDB and compile a structured report.'
+          ]
+        },
+        ragdoc: {
+          title: 'RAG Based Document Q&A',
+          desc: 'End-to-end PDF retrieval pipeline built for fast, accurate document grounding.',
+          points: [
+            'PDF Ingestion: Extracts and chunks text using PyPDF & LangChain text splitters.',
+            'Vector Store: Indexes dense embeddings in FAISS for low-latency similarity search.',
+            'Generation: Synthesizes concise answers from retrieved context chunks in Streamlit.'
+          ]
+        },
+        emotion: {
+          title: 'Emotion Detector – NLP Pipeline',
+          desc: 'Fine-tuned DistilBERT transformer reaching 94% test accuracy on 20,000 tweets.',
+          points: [
+            'Data & Balancing: Trained on dair-ai/emotion (6 classes) with class weighting.',
+            'Optimization: Optuna hyperparameter search and early stopping.',
+            'Evaluation & Serving: Validated with accuracy & F1-score; deployed via Streamlit for real-time inference.'
+          ]
+        }
+      };
+
+      const modal = document.getElementById('arch-modal');
+      const mTitle = document.getElementById('modal-title');
+      const mDesc = document.getElementById('modal-desc');
+      const mPoints = document.getElementById('modal-points');
+      const mClose = document.getElementById('modal-close');
+
+      document.querySelectorAll('[data-arch]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const data = ARCH[btn.dataset.arch];
+          if (!data) return;
+          mTitle.textContent = data.title;
+          mDesc.textContent = data.desc;
+          mPoints.innerHTML = data.points.map(p => `<li>${p}</li>`).join('');
+          modal.classList.add('open');
+          modal.setAttribute('aria-hidden', 'false');
+        });
+      });
+
+      const closeModal = () => {
+        modal.classList.remove('open');
+        modal.setAttribute('aria-hidden', 'true');
+      };
+      mClose.addEventListener('click', closeModal);
+      modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+    });
+  </script>
+</body>
+</html>
+
